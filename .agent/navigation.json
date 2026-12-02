@@ -177,7 +177,7 @@
     {
       "path": "src/content/corrections/cowork.md",
       "title": "Cowork",
-      "lines": 14,
+      "lines": 15,
       "headings": []
     },
     {
@@ -361,8 +361,8 @@
     "tracked_files_only": true
   },
   "generated": {
-    "source_commit": "ef158d5a311205b38df6022844a8089e03e66fab",
-    "content_hash": "ec12550297748fe2",
+    "source_commit": "ca668d6ff0656b4da4fece5c119ec1eb89ff82c8",
+    "content_hash": "4d535644b3a6a43b",
     "generator": "navgen"
   }
 }
